@@ -46,7 +46,7 @@ jobs:
             default: git+https://github.com/ocaml/opam-repository.git
 
       - name: Install SATySFi dependencies
-        run: opam install . --deps-only
+        run: opam install . --deps-only --update-invariant
 
       - name: Build SATySFi
         run: opam exec -- make all
