@@ -12,7 +12,7 @@ depends: [
   "dune" {>= "3.17"}
   "ocaml" {>= "4.12.0" & < "6.0.0"}
   "batteries" {>= "3.6.0" & < "4.0"}
-  "camlimages" {>= "5.0.1" & < "5.0.5"}
+  "camlimages" {>= "5.0.1" & < "6.0"}
   "camlpdf" {= "2.3.1+satysfi"}
   "conf-libpng"
   "core_kernel" {>= "v0.15" & < "v0.16"}
