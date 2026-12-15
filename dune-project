@@ -35,7 +35,7 @@
   (camlimages
    (and
     (>= 5.0.1)
-    (< 5.0.5)))
+    (< 6.0)))
   (camlpdf
    (= 2.3.1+satysfi))
   conf-libpng
